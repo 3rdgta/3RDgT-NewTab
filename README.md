@@ -7,7 +7,7 @@ Search, plan, focus, decorate and use handy tools without leaving the new tab.
 
 [![Download](https://img.shields.io/badge/%E2%AC%87%20Download-3RDgT.zip-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white)](https://github.com/YOUR_USERNAME/YOUR_REPO/releases/latest/download/3RDgT.zip)
 
-![Latest release](https://img.shields.io/github/v/release/YOUR_USERNAME/YOUR_REPO?style=flat-square&color=34A853)
+![Latest release](https://img.shields.io/github/v/release/3rdgta/3RDgT-NewTab)
 ![Manifest V3](https://img.shields.io/badge/Manifest-V3-4285F4?style=flat-square)
 ![No tracking](https://img.shields.io/badge/Tracking-none-34A853?style=flat-square)
 ![Made by](https://img.shields.io/badge/Made%20by-3RDgTA-9775FA?style=flat-square)
