@@ -5,7 +5,7 @@
 **A glass-style Chrome new tab dashboard.**
 Search, plan, focus, decorate and use handy tools without leaving the new tab.
 
-[![Download](https://img.shields.io/badge/%E2%AC%87%20Download-3RDgT.zip-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white)](https://github.com/YOUR_USERNAME/YOUR_REPO/releases/latest/download/3RDgT.zip)
+[![Download](https://img.shields.io/badge/%E2%AC%87%20Download-3RDgT.zip-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white)](https://github.com/3rdgta/3RDgT-NewTab/releases/latest/download/3RDgT.zip)
 
 ![Latest release](https://img.shields.io/github/v/release/3rdgta/3RDgT-NewTab)
 ![Manifest V3](https://img.shields.io/badge/Manifest-V3-4285F4?style=flat-square)
